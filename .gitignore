@@ -1,0 +1,7 @@
+openVPN_credentials.txt
+tokens.json
+*.ovpn
+venv/
+__pycache__/
+*.pyc
+.env
